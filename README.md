@@ -129,6 +129,3 @@ Do not upload the following files to GitHub:
 **Roll Number:** 23U41A4416
 
 **College:** Dadi Institute of Engineering and Technology
-
-
-⭐ If you found this project useful, don't forget to star the repository.
